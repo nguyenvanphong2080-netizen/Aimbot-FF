@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tool UI - Rainbow Effect</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Giao diện chọn chức năng</h1>
+
+    <div id="auth-section">
+      <p class="label">Nhập key để tiếp tục</p>
+      <div class="input-row">
+        <input id="keyInput" type="text" placeholder="Nhập key...">
+        <button id="checkBtn">Xác nhận</button>
+      </div>
+      <p class="note">Key: <b>1123</b></p>
+
+      <div id="loadingBox" style="display:none;">
+        <div class="loading"><div class="bar"></div></div>
+        <p class="note">Loading...</p>
+      </div>
+    </div>
+
+    <div id="controls-section" style="display:none;">
+      <p class="label">Chọn chức năng</p>
+
+      <button class="dropdown-btn" id="ddToggle">Chọn chức năng <span id="ddArrow">▼</span></button>
+
+      <div class="dropdown-menu" id="ddMenu">
+        <label><input type="checkbox" class="opt" value="AIMBOT"> AIMBOT</label>
+        <label><input type="checkbox" class="opt" value="AIMLOCK"> AIMLOCK</label>
+        <label><input type="checkbox" class="opt" value="NHẸ TÂM"> NHẸ TÂM</label>
+
+        <div class="slider-box">
+          <label>SENSITIVITY: <span id="sensVal">50</span></label>
+          <input type="range" id="sens" min="1" max="100" value="50">
+        </div>
+
+        <div class="switch-box">
+          <span>NORECOIL</span>
+          <div id="switch" class="switch"><div class="knob"></div></div>
+        </div>
+      </div>
+
+      <div class="log" id="log"></div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
